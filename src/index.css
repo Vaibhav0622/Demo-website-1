@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-whatsapp: #147a42;
+  --color-on-whatsapp: #ffffff;
+  --color-whatsapp-container: #e6f4ec;
+  --color-on-whatsapp-container: #0b4d28;
+
+  --color-clinic-primary: #00433d;
+  --color-clinic-on-primary: #ffffff;
+  --color-clinic-primary-container: #0f5c54;
+  --color-clinic-on-primary-container: #8fd2c7;
+
+  --color-clinic-secondary: #a23e18;
+  --color-clinic-on-secondary: #ffffff;
+
+  --color-clinic-surface: #fbf9f6;
+  --color-clinic-surface-low: #f5f3f0;
+  --color-clinic-surface-container: #efeeeb;
+  --color-clinic-surface-lowest: #ffffff;
+  --color-clinic-surface-variant: #dbe5e2;
+
+  --color-clinic-ink: #1b1c1a;
+  --color-clinic-ink-muted: #3f4947;
+  --color-clinic-outline: #6f7977;
+  --color-clinic-outline-variant: #bec9c6;
+
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fbf9f6;
+    color: #1b1c1a;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.clinic-map-canvas {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.clinic-map-canvas:active {
+  cursor: grabbing;
+}

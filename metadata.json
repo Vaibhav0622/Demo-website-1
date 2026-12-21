@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Grove Dental",
+  "description": "Calm, honest neighborhood multi-specialty dental care with three specialists, interactive clinic locator map, and instant WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
